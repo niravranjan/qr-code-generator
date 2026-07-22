@@ -11,7 +11,7 @@ A simple command-line Python tool to generate QR codes from any text or URL. Sup
 
 ## Demo
 
-![Sample QR Code](my_first_qr.png)
+![Sample QR Code](Open-Linkedin.png)
 
 ## Requirements
 
