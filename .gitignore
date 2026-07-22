@@ -1,0 +1,17 @@
+# Virtual environment
+env-1/
+venv/
+
+# Generated QR code images
+*.png
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Environment variables (agar kabhi API keys use karo future me)
+.env
+!Open-Linkedin.png
